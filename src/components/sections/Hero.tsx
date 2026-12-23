@@ -164,15 +164,6 @@ export default function Hero() {
                 <ArrowSwap />
               </a>
             </Magnetic>
-            <a
-              href="/Resty_Nazareno_resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex min-h-14 items-center gap-2.5 rounded-full border border-white/20 px-6 text-base font-semibold text-paper transition-colors duration-300 hover:border-paper hover:bg-paper hover:text-ink"
-            >
-              Resume
-              <ArrowSwap />
-            </a>
           </motion.div>
         </div>
 
