@@ -23,7 +23,7 @@ const timeline: TimelineEntry[] = [
     ],
   },
   {
-    period: "Sep 2026",
+    period: "Sep 2026 – Oct 2026",
     role: "Freelance Full-Stack Developer",
     company: "Ghost AI Solutions",
     meta: "Freelance · Remote",
