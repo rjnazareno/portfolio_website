@@ -16,7 +16,7 @@ import { ArrowSwap, EASE, Magnetic } from "../ui/motion";
 
 const roles = [
   "Full-Stack Developer",
-  "AI-Assisted Development",
+  "AI Developer Tools",
   "Business Process Automation",
 ];
 

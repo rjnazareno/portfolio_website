@@ -41,8 +41,8 @@ export default function Projects() {
             />
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-muted md:text-lg">
-                Production systems I built for real businesses, followed by
-                earlier full-stack and mobile projects.
+                Production systems I built for real businesses, an AI developer
+                tool, and earlier full-stack and mobile projects.
               </p>
             </Reveal>
           </div>
@@ -131,7 +131,7 @@ export default function Projects() {
                       {...target}
                       className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-ink"
                     >
-                      {external ? "Live site" : "Details"}
+                      {external ? (project.liveLabel ?? "Live site") : "Details"}
                       <ArrowSwap />
                     </a>
                   </div>

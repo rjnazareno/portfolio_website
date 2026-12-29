@@ -11,13 +11,14 @@ export interface Project {
   title: string;
   context?: string;
   description: string;
-  image: string;
+  image?: string;
   tags: string[];
   highlights?: string[];
   stats?: { value: string; label: string }[];
   screens?: ProjectScreen[];
   featured?: boolean;
   liveUrl?: string;
+  liveLabel?: string;
   repoUrl?: string;
 }
 
@@ -25,6 +26,7 @@ const harley = "/projects/harley";
 const crm = "/projects/crm";
 const sites = "/projects/crm/sites";
 const souq = "/projects/souqintel";
+const rssSite = "/projects/resourcestaff-site";
 
 const projects: Project[] = [
   {
@@ -96,6 +98,48 @@ const projects: Project[] = [
       { group: "Crew", src: `${crm}/31-field-job.png`, title: "On the clock", caption: "Location-checked clock-in and clock-out on site. It warns when a shift runs past its scheduled end.", phone: true },
     ],
     featured: true,
+  },
+  {
+    slug: "super-developer",
+    title: "Super Developer",
+    context: "Claude Code plugin · Personal project",
+    description:
+      "A plugin that turns a client call or brief into a build plan, then builds and checks the app. I tested a team of AI agents against one model and kept what the numbers supported.",
+    tags: ["Python", "Claude Code", "Skills", "Subagents", "Local transcription"],
+    highlights: [
+      "Client calls are transcribed on my own computer, with suggested questions as the call goes.",
+      "Two AI reviewers check each build: one against what the client said, one by trying to break it.",
+      "Benchmarks run on the same messy client call, with blind graders in the final round.",
+    ],
+    stats: [
+      { value: "3", label: "benchmark rounds" },
+      { value: "4×", label: "the cost of one model, for the agent team" },
+    ],
+    featured: true,
+  },
+  {
+    slug: "resourcestaff-site",
+    title: "Resource Staff Website",
+    context: "Website redesign · Resource Staffing Solutions",
+    description:
+      "Eight-page redesign of the company's public website, for Australian businesses that hire teams in the Philippines. This is a preview and has not launched yet.",
+    image: `${rssSite}/home.webp`,
+    tags: ["HTML", "CSS", "JavaScript", "Node.js"],
+    highlights: [
+      "Plain HTML, CSS and JavaScript, built by one Node script with no framework.",
+      "The build stops if a photo or link is missing, or if a photo has no alt text.",
+      "Photos from the company's own office, short copy and a clear path to booking a call.",
+    ],
+    screens: [
+      { src: `${rssSite}/home.webp`, title: "Home", caption: "The offer in one sentence beside the team at work, with the call button always in the top bar." },
+      { src: `${rssSite}/partner.webp`, title: "Partner", caption: "Why companies offshore, and the roles they can fill." },
+      { src: `${rssSite}/how.webp`, title: "How it works", caption: "Each step, from the first brief to a working team." },
+      { src: `${rssSite}/security.webp`, title: "Security", caption: "How client data is protected, in plain words." },
+      { src: `${rssSite}/about.webp`, title: "About", caption: "Who the company is and what working there is like." },
+      { src: `${rssSite}/mobile.webp`, title: "On a phone", caption: "The home page on a phone.", phone: true },
+    ],
+    liveUrl: "https://newsite.resourcestaffonline.com/versiona/",
+    liveLabel: "Preview",
   },
   {
     slug: "clean-and-bright",
