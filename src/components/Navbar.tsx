@@ -204,14 +204,6 @@ export default function Navbar() {
               <a href="tel:+639455069726" className="block text-muted">
                 +63 945 506 9726
               </a>
-              <a
-                href="/Resty_Nazareno_resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block pt-3 text-ink underline underline-offset-4"
-              >
-                Resume
-              </a>
             </motion.div>
           </motion.div>
         )}

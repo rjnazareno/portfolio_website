@@ -6,7 +6,6 @@ const links = [
   { label: "GitHub", href: "https://github.com/rjnazareno" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/resty-james-nazareno-142ab4345" },
   { label: "+63 945 506 9726", href: "tel:+639455069726" },
-  { label: "Resume", href: "/Resty_Nazareno_resume.pdf" },
 ];
 
 export default function Contact() {
@@ -48,7 +47,7 @@ export default function Contact() {
         </Reveal>
 
         <Reveal delay={0.35} className="mt-16 md:mt-24">
-          <ul className="grid border-t border-white/15 sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-4">
+          <ul className="grid border-t border-white/15 sm:grid-cols-3 sm:gap-x-8">
             {links.map((link) => (
               <li key={link.label}>
                 <a
