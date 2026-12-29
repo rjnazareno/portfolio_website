@@ -18,6 +18,7 @@ export interface Project {
   screens?: ProjectScreen[];
   featured?: boolean;
   liveUrl?: string;
+  liveLabel?: string;
   repoUrl?: string;
 }
 
@@ -25,6 +26,7 @@ const harley = "/projects/harley";
 const crm = "/projects/crm";
 const sites = "/projects/crm/sites";
 const souq = "/projects/souqintel";
+const rssSite = "/projects/resourcestaff-site";
 
 const projects: Project[] = [
   {
@@ -114,6 +116,30 @@ const projects: Project[] = [
       { value: "4×", label: "the cost of one model, for the agent team" },
     ],
     featured: true,
+  },
+  {
+    slug: "resourcestaff-site",
+    title: "Resource Staff Website",
+    context: "Website redesign · Resource Staffing Solutions",
+    description:
+      "Eight-page redesign of the company's public website, for Australian businesses that hire teams in the Philippines. This is a preview and has not launched yet.",
+    image: `${rssSite}/home.webp`,
+    tags: ["HTML", "CSS", "JavaScript", "Node.js"],
+    highlights: [
+      "Plain HTML, CSS and JavaScript, built by one Node script with no framework.",
+      "The build stops if a photo or link is missing, or if a photo has no alt text.",
+      "Photos from the company's own office, short copy and a clear path to booking a call.",
+    ],
+    screens: [
+      { src: `${rssSite}/home.webp`, title: "Home", caption: "The offer in one sentence beside the team at work, with the call button always in the top bar." },
+      { src: `${rssSite}/partner.webp`, title: "Partner", caption: "Why companies offshore, and the roles they can fill." },
+      { src: `${rssSite}/how.webp`, title: "How it works", caption: "Each step, from the first brief to a working team." },
+      { src: `${rssSite}/security.webp`, title: "Security", caption: "How client data is protected, in plain words." },
+      { src: `${rssSite}/about.webp`, title: "About", caption: "Who the company is and what working there is like." },
+      { src: `${rssSite}/mobile.webp`, title: "On a phone", caption: "The home page on a phone.", phone: true },
+    ],
+    liveUrl: "https://newsite.resourcestaffonline.com/versiona/",
+    liveLabel: "Preview",
   },
   {
     slug: "clean-and-bright",

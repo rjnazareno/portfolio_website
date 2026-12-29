@@ -131,7 +131,7 @@ export default function Projects() {
                       {...target}
                       className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-ink"
                     >
-                      {external ? "Live site" : "Details"}
+                      {external ? (project.liveLabel ?? "Live site") : "Details"}
                       <ArrowSwap />
                     </a>
                   </div>

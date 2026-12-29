@@ -124,7 +124,7 @@ export default function AllWorks() {
                             rel="noopener noreferrer"
                             className="inline-flex min-h-12 items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-panel transition-shadow duration-300 hover:shadow-[0_12px_28px_rgba(22,22,22,0.25)]"
                           >
-                            Live Site
+                            {project.liveLabel ?? "Live Site"}
                             <ArrowSwap />
                           </a>
                         )}
