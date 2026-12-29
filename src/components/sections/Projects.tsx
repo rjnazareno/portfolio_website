@@ -41,8 +41,8 @@ export default function Projects() {
             />
             <Reveal delay={0.15}>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-muted md:text-lg">
-                Production systems I built for real businesses, followed by
-                earlier full-stack and mobile projects.
+                Production systems I built for real businesses, an AI developer
+                tool, and earlier full-stack and mobile projects.
               </p>
             </Reveal>
           </div>

@@ -12,7 +12,7 @@ const skills: SkillCategory[] = [
   {
     title: "AI-Assisted Development",
     skills: [
-      { name: "Claude", icon: "SiClaude" },
+      { name: "Claude Code (plugins, skills, subagents)", icon: "SiClaude" },
       { name: "OpenAI Codex", icon: "SiOpenai" },
       { name: "Ollama (local LLMs)", icon: "SiOllama" },
       { name: "OpenAI API", icon: "SiOpenai" },
@@ -35,10 +35,14 @@ const skills: SkillCategory[] = [
       { name: "PHP", icon: "SiPhp" },
       { name: "Laravel", icon: "SiLaravel" },
       { name: "JavaScript", icon: "SiJavascript" },
+      { name: "TypeScript", icon: "SiTypescript" },
+      { name: "Python", icon: "SiPython" },
       { name: "HTML/CSS", icon: "SiHtml5" },
       { name: "Tailwind CSS", icon: "SiTailwindcss" },
       { name: "React", icon: "SiReact" },
       { name: "Inertia.js", icon: "SiInertia" },
+      { name: "Next.js", icon: "SiNextdotjs" },
+      { name: "Astro", icon: "SiAstro" },
       { name: "Node.js", icon: "SiNodedotjs" },
       { name: "Express.js", icon: "SiExpress" },
       { name: "Flutter/Dart", icon: "SiFlutter" },

@@ -150,10 +150,50 @@ function UAmatchShowcase() {
   );
 }
 
+/* Round 3 of the plugin's benchmarks, graded blind. */
+const BENCHMARK = [
+  { name: "One model", score: 21, time: 24, cost: "$6.67" },
+  { name: "One model + plugin", score: 20, time: 17, cost: "$4.38" },
+  { name: "Five-agent team", score: 17, time: 60, cost: "$17.46" },
+];
+
+function BenchmarkTable() {
+  return (
+    <div className="flex h-full flex-col justify-center overflow-hidden rounded-md border border-ink/10 bg-panel p-3 sm:p-8">
+      <table className="w-full whitespace-nowrap text-left text-xs text-ink sm:text-base">
+        <caption className="mb-1 text-left text-sm font-semibold text-ink sm:mb-6 sm:text-lg">
+          Same client call, three ways to build it
+        </caption>
+        <thead className="text-muted">
+          <tr className="border-b border-ink/15">
+            <th scope="col" className="py-1 sm:py-2 font-medium">Setup</th>
+            <th scope="col" className="py-1 sm:py-2 text-right font-medium">Score / 25</th>
+            <th scope="col" className="py-1 sm:py-2 text-right font-medium">Minutes</th>
+            <th scope="col" className="py-1 sm:py-2 text-right font-medium">Cost</th>
+          </tr>
+        </thead>
+        <tbody className="tabular-nums">
+          {BENCHMARK.map((row) => (
+            <tr key={row.name} className="border-b border-ink/10">
+              <th scope="row" className="py-1.5 pr-2 font-semibold sm:py-4">{row.name}</th>
+              <td className="py-1.5 text-right sm:py-4">{row.score}</td>
+              <td className="py-1.5 text-right sm:py-4">{row.time}</td>
+              <td className="py-1.5 text-right sm:py-4">{row.cost}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="mt-2 text-xs text-muted sm:mt-5 sm:text-sm">Final round, graded blind.</p>
+    </div>
+  );
+}
+
 export default function ProjectVisual({ project }: { project: Project }) {
   if (project.slug === "harley") return <PlatformStack />;
   if (project.slug === "field-service-crm") return <CrmShowcase />;
   if (project.slug === "uamatch") return <UAmatchShowcase />;
+  if (project.slug === "super-developer") return <BenchmarkTable />;
+  if (!project.image) return null;
 
   return (
     <div className="relative h-full overflow-hidden rounded-md border border-ink/10 bg-panel">

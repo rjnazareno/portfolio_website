@@ -11,7 +11,7 @@ export interface Project {
   title: string;
   context?: string;
   description: string;
-  image: string;
+  image?: string;
   tags: string[];
   highlights?: string[];
   stats?: { value: string; label: string }[];
@@ -94,6 +94,24 @@ const projects: Project[] = [
       { group: "Office", src: `${crm}/14-estimate-record.png`, title: "Estimate", caption: "Good, better and best options with cost, price and margin on each. The customer picks one from a link, and it becomes a job." },
       { group: "Crew", src: `${crm}/30-field-schedule.png`, title: "Today's jobs", caption: "Crew members see only their own jobs, with directions, gate codes and checklists.", phone: true },
       { group: "Crew", src: `${crm}/31-field-job.png`, title: "On the clock", caption: "Location-checked clock-in and clock-out on site. It warns when a shift runs past its scheduled end.", phone: true },
+    ],
+    featured: true,
+  },
+  {
+    slug: "super-developer",
+    title: "Super Developer",
+    context: "Claude Code plugin · Personal project",
+    description:
+      "A plugin that turns a client call or brief into a build plan, then builds and checks the app. I tested a team of AI agents against one model and kept what the numbers supported.",
+    tags: ["Python", "Claude Code", "Skills", "Subagents", "Local transcription"],
+    highlights: [
+      "Client calls are transcribed on my own computer, with suggested questions as the call goes.",
+      "Two AI reviewers check each build: one against what the client said, one by trying to break it.",
+      "Benchmarks run on the same messy client call, with blind graders in the final round.",
+    ],
+    stats: [
+      { value: "3", label: "benchmark rounds" },
+      { value: "4×", label: "the cost of one model, for the agent team" },
     ],
     featured: true,
   },

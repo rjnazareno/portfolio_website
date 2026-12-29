@@ -22,9 +22,12 @@ const bodoni = Bodoni_Moda({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://rj-nazareno-portfolio.vercel.app"),
+  openGraph: { type: "website", url: "/", siteName: "Resty James Nazareno" },
+  twitter: { card: "summary_large_image" },
   title: "Resty James Nazareno | Full-Stack Software Developer",
   description:
-    "Portfolio of Resty James M. Nazareno, a full-stack software developer in Pampanga, Philippines, building HRIS, CRM, inventory, and ticketing systems with AI-assisted development.",
+    "Portfolio of Resty James M. Nazareno, a full-stack software developer in Pampanga, Philippines, building HRIS, CRM, inventory, and ticketing systems, plus AI developer tools.",
 };
 
 export default function RootLayout({
